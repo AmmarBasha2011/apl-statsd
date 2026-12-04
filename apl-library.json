@@ -1,0 +1,20 @@
+{
+  "name": "statsd",
+  "package": "statsd",
+  "version": "1.0.0",
+  "title": "مكتبة statsd — مكتبة statsd للغة APL للغة APL",
+  "description": "مكتبة statsd للغة APL. كلمات عربية للغة APL تلف حزمة statsd.",
+  "entry": "statsd_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "statsd"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "statsd"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-statsd"
+}
